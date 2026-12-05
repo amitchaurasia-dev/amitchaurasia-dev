@@ -67,7 +67,8 @@ I'm a **Full Stack Developer with 2+ years of hands-on experience** building res
 
 ---
 
-## 🚀 Featured Project
+
+## 🚀 Featured Projects
 
 ### 🌍 WorldAtlas
 
@@ -87,6 +88,36 @@ A responsive web application to explore countries around the world and view usef
     <img src="https://img.shields.io/badge/Live_Demo-2575FC?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
   <a href="https://github.com/amitchaurasia-dev/WorldAtlas">
+    <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+### 💼 Xpecto
+
+A landing page project designed to present information through a clean and responsive web interface.
+
+<p align="center">
+  <a href="https://x-pecto.netlify.app/">
+    <img src="https://img.shields.io/badge/Live_Demo-2575FC?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="https://github.com/amitchaurasia-dev/xpecto">
+    <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+### 📈 Listing in IPO
+
+A static website designed to present IPO-related information through a structured web interface.
+
+<p align="center">
+  <a href="https://listing-in-ipo.netlify.app/">
+    <img src="https://img.shields.io/badge/Live_Demo-2575FC?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="https://github.com/amitchaurasia-dev/listing-in-ipo">
     <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
