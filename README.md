@@ -3,7 +3,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A11CB,50:2575FC,100:00C9A7&height=200&section=header&text=Hi%20there%20%F0%9F%91%8B%20I'm%20Amit%20Chaurasia&fontSize=36&fontColor=ffffff&animation=twinkling&fontAlignY=38" width="100%" />
 </p>
 
-<h3 align="center">Full Stack Developer | React.js • Node.js • Express.js</h3>
+<h3 align="center">Full Stack Developer | React.js • Node.js • Express.js • MS SQL Server</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+Scalable+Web+Applications;Developing+REST+APIs;Turning+Ideas+Into+Digital+Solutions" alt="Typing SVG" />
